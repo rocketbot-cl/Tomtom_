@@ -1,28 +1,40 @@
-# Tomtom_
- Module to validate an address
- 
- **You must create an account in Tomtom's page and get a key.
-
-For more information go to: <a href="https://developer.tomtom.com/">Tomtom</a>
 
 
-![alt text](https://raw.githubusercontent.com/rocketbot-cl/Tomtom_/master/example/tomtom.png)
 
-<h2>Link to API documentation</h2>
-<p>
-  <ul>
-    <li>
-      <a href="https://developer.tomtom.com/search-api/search-api-documentation">
-        Tomtom Geocode
-      </a>
-    </li>
-  </ul> 
-</p>
 
-<h2>License</h2>
+# Tomtom
+  
+Module to send logs to Rocketbot Orchestrator and alerts to emails configured in process.  
 
-<p><a href="http://badges.mit-license.org" rel="nofollow"><img src="https://camo.githubusercontent.com/107590fac8cbd65071396bb4d04040f76cde5bde/687474703a2f2f696d672e736869656c64732e696f2f3a6c6963656e73652d6d69742d626c75652e7376673f7374796c653d666c61742d737175617265" alt="License" data-canonical-src="http://img.shields.io/:license-mit-blue.svg?style=flat-square" style="max-width:100%;"></a></p>
+*Read this in other languages: [English](README.md), [Português](README.pr.md), [Español](README.es.md)*
 
-<ul>
-  <li><strong><a href="http://opensource.org/licenses/mit-license.php" rel="nofollow">MIT license</a></strong></li>
-</ul>  
+## How to install this module
+  
+To install the module in Rocketbot Studio, it can be done in two ways:
+1. Manual: __Download__ the .zip file and unzip it in the modules folder. The folder name must be the same as the module and inside it must have the following files and folders: \__init__.py, package.json, docs, example and libs. If you have the application open, refresh your browser to be able to use the new module.
+2. Automatic: When entering Rocketbot Studio on the right margin you will find the **Addons** section, select **Install Mods**, search for the desired module and press install.  
+
+
+## Overview
+
+
+1. Validate Address  
+Validate Address  
+
+
+
+
+----
+### OS
+
+- windows
+- mac
+- linux
+- docker
+
+### Dependencies
+
+### License
+  
+![MIT](https://camo.githubusercontent.com/107590fac8cbd65071396bb4d04040f76cde5bde/687474703a2f2f696d672e736869656c64732e696f2f3a6c6963656e73652d6d69742d626c75652e7376673f7374796c653d666c61742d737175617265)  
+[MIT](http://opensource.org/licenses/mit-license.ph)
