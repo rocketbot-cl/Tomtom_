@@ -2,9 +2,9 @@
     "author":"Marcela Vergara",
     "description": "Module for validating an address",
     "description_lang": {
-        "en": "Module to send logs to Rocketbot Orchestrator and alerts to emails configured in process.",
-        "es": "Módulo para enviar registros al Rocketbot Orchestrator y alertas a los correos electrónicos configurados en el proceso.",
-        "pr": "Módulo para enviar registros ao Rocketbot Orchestrator e alertas para os e-mails configurados no processo."
+    "en": "Module for validating an address with TomTom.",
+    "es": "Módulo para validar una dirección con TomTom.",
+    "pr": "Módulo para validar um endereço com TomTom."
     },
     "disclaimer":"THERE IS NO WARRANTY FOR THE PROGRAM, TO THE EXTENT PERMITTED BY APPLICABLE LAW. EXCEPT WHEN OTHERWISE STATED IN WRITING THE COPYRIGHT HOLDERS AND/OR OTHER PARTIES PROVIDE THE PROGRAM “AS IS” WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESSED OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE. THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE PROGRAM IS WITH YOU. SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF ALL NECESSARY SERVICING, REPAIR OR CORRECTION.",
     "version":"0.2",
